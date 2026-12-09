@@ -23,7 +23,7 @@ export default function Home() {
         theme="charcoal"
         heading="Ready to Experience Better Sleep?"
         description="Browse our complete collection online and have your handcrafted mattress delivered directly to your door."
-        buttons={[{ label: "Shop From Home", href: "/shop" }]}
+        buttons={[{ label: "Shop From Home", href: "https://www.shopdutchcraft.com/", external: true }]}
       />
       <RetailerBanner />
       <Footer />

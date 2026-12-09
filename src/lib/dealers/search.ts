@@ -14,7 +14,7 @@ export type SearchOutcome =
 
 export async function searchDealers(
   rawZip: string,
-  radiusMiles = 50,
+  radiusMiles = 60,
 ): Promise<SearchOutcome> {
   const zip = normalizeZip(rawZip);
 

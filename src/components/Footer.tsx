@@ -40,12 +40,14 @@ export default function Footer() {
           <p className="text-sm text-white/70 mb-4">
             Browse our complete collection and order directly from our official online store.
           </p>
-          <Link
-            href="/shop"
+          <a
+            href="https://www.shopdutchcraft.com/"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-sky-300 hover:bg-navy-700 text-white text-sm font-medium px-4 py-2 rounded transition-colors"
           >
             Shop From Home
-          </Link>
+          </a>
         </div>
         <div>
           <h4 className="font-semibold mb-4">Contact</h4>

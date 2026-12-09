@@ -1,6 +1,4 @@
 export const contact = {
-  phone: "(931) 243-4425",
-  phoneTel: "931-243-4425",
   address: {
     street: "1012 Mitchell St",
     city: "Celina",

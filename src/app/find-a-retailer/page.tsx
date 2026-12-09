@@ -46,7 +46,7 @@ export default function FindRetailerPage() {
             Find a Retailer
           </h1>
           <p className="text-slate text-lg">
-            Enter your zip code to find authorized Dutch Craft dealers within 50
+            Enter your zip code to find authorized Dutch Craft dealers within 60
             miles.
           </p>
           <div className="mt-8 border-t-2 border-sky-300" />
@@ -90,7 +90,7 @@ export default function FindRetailerPage() {
 
           {results !== null && results.length === 0 && (
             <p className="text-center text-slate py-12">
-              No retailers found within 50 miles. Please try a different zip
+              No retailers found within 60 miles. Please try a different zip
               code or{" "}
               <a
                 href="/contact"

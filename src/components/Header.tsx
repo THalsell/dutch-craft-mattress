@@ -85,9 +85,14 @@ export default function Header() {
             Find a Retailer
           </Link>
 
-          <Link href="/shop" className={`${linkClass} inline-flex items-center gap-1`}>
+          <a
+            href="https://www.shopdutchcraft.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className={`${linkClass} inline-flex items-center gap-1`}
+          >
             Shop From Home
-          </Link>
+          </a>
 
           <Link href="/partner-with-us" className={linkClass}>
             Partner with Us
@@ -142,13 +147,15 @@ export default function Header() {
             Find a Retailer
           </Link>
 
-          <Link
-            href="/shop"
+          <a
+            href="https://www.shopdutchcraft.com/"
+            target="_blank"
+            rel="noopener noreferrer"
             onClick={() => setMenuOpen(false)}
             className={`${linkClass} inline-flex items-center gap-1`}
           >
             Shop From Home
-          </Link>
+          </a>
 
           <Link
             href="/partner-with-us"

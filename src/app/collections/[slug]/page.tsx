@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import Header from "@/src/components/Header";
 import Footer from "@/src/components/Footer";
+import CollectionDealerLocator from "@/src/components/CollectionDealerLocator";
 import { collections, type Model } from "@/src/data/collections";
 
 function slugify(name: string) {
@@ -117,6 +118,8 @@ export default async function CollectionPage({ params }: { params: Promise<{ slu
           )}
         </div>
       </section>
+
+      <CollectionDealerLocator collectionName={collection.name} />
 
       {/* Disclaimer */}
       <section className="bg-fog py-6">
