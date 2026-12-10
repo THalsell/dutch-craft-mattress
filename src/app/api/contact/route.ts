@@ -15,6 +15,7 @@ export async function POST(request: Request) {
     const { error } = await resend.emails.send({
       from: `Dutch Craft Website <${contact.senderEmail}>`,
       to: contact.ownerEmail,
+      replyTo: email,
       subject: `Contact Form Message from ${name}`,
       html: `
         <p><strong>Name:</strong> ${name}</p>
