@@ -1,5 +1,6 @@
 import { Resend } from "resend";
 import { NextResponse } from "next/server";
+import { contact } from "@/src/data/contact";
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 
@@ -14,12 +15,14 @@ export async function POST(request: Request) {
     const subject =
       type === "driver" ? "Driver Application" : "Factory Application";
 
-    await resend.emails.send({
-      from: "Dutch Craft Applications <onboarding@resend.dev>",
-      to: "claypowersports.tiffanyh@gmail.com",
+    const { error } = await resend.emails.send({
+      from: `Dutch Craft Applications <${contact.senderEmail}>`,
+      to: contact.applicationsEmail,
       subject,
       html,
     });
+
+    if (error) throw error;
 
     return NextResponse.json({ success: true });
   } catch (error) {

@@ -7,6 +7,7 @@ export const contact = {
   },
   ownerEmail: "eli@twlakes.net",
   applicationsEmail: "alicia@dutchcraftmattress.com",
+  senderEmail: "website@dutchcraft.net",
   facebook: "https://www.facebook.com/DutchCraftMattressCompany",
   shopUrl: "https://www.shopdutchcraft.com",
 } as const;

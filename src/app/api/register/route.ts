@@ -1,5 +1,6 @@
 import { Resend } from "resend";
 import { NextResponse } from "next/server";
+import { contact } from "@/src/data/contact";
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 
@@ -36,9 +37,9 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: "Missing required fields" }, { status: 400 });
     }
 
-    await resend.emails.send({
-      from: "Dutch Craft Website <onboarding@resend.dev>",
-      to: "eli@twlakes.net",
+    const { error } = await resend.emails.send({
+      from: `Dutch Craft Website <${contact.senderEmail}>`,
+      to: contact.ownerEmail,
       subject: `Mattress Warranty Registration — ${name}`,
       html: `
         <h2 style="font-family:sans-serif;">Dutch Craft Mattress — Warranty Registration</h2>
@@ -55,6 +56,8 @@ export async function POST(request: Request) {
         </table>
       `,
     });
+
+    if (error) throw error;
 
     return NextResponse.json({ success: true });
   } catch (error) {
